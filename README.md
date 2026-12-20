@@ -6,15 +6,14 @@
 <p align="center"><b>Akıllı otopark keşif sistemi</b> — Türkiye'deki otoparkları harita üzerinde keşfedin,<br>fiyat ve doluluk bilgilerini inceleyin, tek dokunuşla yol tarifi alın.</p>
 
 <p align="center">
-  <a href="https://github.com/furkantr1923/parksense/actions/workflows/build.yml"><img src="https://github.com/furkantr1923/parksense/actions/workflows/build.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/Flutter-3.50-02569B?logo=flutter" alt="Flutter">
   <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-1F5BFF" alt="Platform">
-  <img src="https://img.shields.io/badge/lisans-tüm%20hakları%20saklıdır-lightgrey" alt="MIT">
+  <img src="https://img.shields.io/badge/lisans-tüm%20hakları%20saklıdır-lightgrey" alt="Lisans: tüm hakları saklıdır">
   <img src="https://img.shields.io/badge/reklam-yok-0F172A" alt="Reklamsız">
 </p>
 
 <p align="center">
-  <a href="https://github.com/furkantr1923/parksense/releases/latest"><b>⬇️ İndir (Windows Setup · Portable · Android APK)</b></a>
+  <a href="https://github.com/furkantr1923/parksense/tree/builds"><b>⬇️ İndir (Windows Setup · Portable · Android APK)</b></a>
 </p>
 
 ---
